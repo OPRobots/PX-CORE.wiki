@@ -6,4 +6,4 @@
 - [Especificaciones Técnicas](https://github.com/OPRobots/PX-CORE/wiki/Especificaciones-t%C3%A9cnicas)
 - [Recursos Adicionales](https://github.com/OPRobots/PX-CORE/wiki/Recursos-adicionales)
 
-<img src="https://oprobots.github.io/assets/img/tienda/modulos/px-core/px-core_01.png" width="200"/>
+<img src="https://oprobots.github.io/assets/img/tienda/modulos/px-core/px-core_01.png" alt="PX-Core" width="200" class="center"/>
