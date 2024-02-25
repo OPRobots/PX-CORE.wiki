@@ -1,5 +1,5 @@
-# [Inicio](#wiki-de-la-px-core)
-- [Sobre la PX-Core](#sobre-la-px-core)
+# [Inicio](https://github.com/OPRobots/PX-CORE/wiki)
+- [Sobre la PX-Core](https://github.com/OPRobots/PX-CORE/wiki/Sobre-la-PX%E2%80%90Core)
 - [Guía de Montaje](#guía-de-montaje)
 - [Tutoriales de Programación](#tutoriales-de-programación)
 - [Especificaciones Técnicas](#especificaciones-técnicas)
