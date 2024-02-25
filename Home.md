@@ -6,7 +6,7 @@ Esta wiki está diseñada para proporcionar toda la información que necesitas p
 
 La placa PX-Core es el componente central de nuestros kits PX, diseñada para ofrecer un rendimiento excepcional y versatilidad en una amplia gama de proyectos de robótica. Por ejemplo robots velocistas, de minisumo o de laberinto, nuestra placa es una base sólida para la construcción y programación de robots.
 
-## [Guía de montaje](#guía-de-montaje)
+## [Guía de montaje](https://github.com/OPRobots/PX-CORE/wiki/Gu%C3%ADa-de-montaje)
 
 Aquí encontrarás las instrucciones paso a paso para ensamblar y configurar tu PX-Core. Desde la conexión de los componentes hasta la carga de código, estas instrucciones te acompañarán a lo largo de todo el proceso de montaje.
 
