@@ -1,4 +1,4 @@
-¡Bienvenido a la Wiki de la placa PX-Core! 
+# ¡Bienvenido a la Wiki de la placa PX-Core! 
 
 Esta wiki está diseñada para proporcionar toda la información que necesitas para sacar el máximo provecho de tu PX-Core. Ya sea que seas un principiante entusiasmado o un experto en robótica, aquí encontrarás recursos útiles, tutoriales paso a paso y detalles técnicos sobre nuestra placa.
 
