@@ -2,7 +2,7 @@
 
 Esta wiki está diseñada para proporcionar toda la información que necesitas para sacar el máximo provecho de tu PX-Core. Ya sea que seas un principiante entusiasmado o un experto en robótica, aquí encontrarás recursos útiles, tutoriales paso a paso y detalles técnicos sobre nuestra placa.
 
-## [Sobre la PX-Core](#sobre-la-px-core)
+## [Sobre la PX-Core](https://github.com/OPRobots/PX-CORE/wiki/Sobre-la-PX%E2%80%90Core)
 
 La placa PX-Core es el componente central de nuestros kits PX, diseñada para ofrecer un rendimiento excepcional y versatilidad en una amplia gama de proyectos de robótica. Por ejemplo robots velocistas, de minisumo o de laberinto, nuestra placa es una base sólida para la construcción y programación de robots.
 
